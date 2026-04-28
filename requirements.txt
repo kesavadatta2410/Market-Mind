@@ -1,0 +1,28 @@
+# MarketMind — Python Dependencies
+# Pin major versions for reproducibility
+
+# LLM & Orchestration
+langgraph>=0.2,<0.3
+langchain>=0.3,<0.4
+langchain-core>=0.3,<0.4
+langchain-groq>=0.2,<0.3
+
+# Data Sources
+yfinance>=0.2.40
+newsapi-python>=0.2.7
+pycoingecko>=3.1.0
+requests>=2.31.0
+
+# Scientific / Numeric
+pandas>=2.1.0
+numpy>=1.26.0
+
+# Visualization
+plotly>=5.18.0
+
+# App Framework
+streamlit>=1.35.0
+
+# Utilities
+python-dotenv>=1.0.0
+typing-extensions>=4.9.0
